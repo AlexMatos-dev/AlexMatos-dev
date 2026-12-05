@@ -1,6 +1,7 @@
 # Olá, eu sou Alex Matos! 
 
 🐘💜 Sou desenvolvedor Back-End especializado em **PHP** e **Laravel**.
+ Estou também desenvolvendo em Java atendendo clientes de pequenos comércios
 
 🌍 Estou localizado em Euclides Da Cunha, Brasil.
 
@@ -13,10 +14,8 @@
   - Laravel
   - MySQL
   - React
+  - Java
 
-- 🌱 **Objetivos para 2025**:
-  - Contribuir para projetos open-source.
-  - Aprender sobre DevOps.
 
 ## Contatos
 
