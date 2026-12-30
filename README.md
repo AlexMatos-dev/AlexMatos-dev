@@ -23,32 +23,24 @@ Desenvolvedor de sistemas (**desktop, mobile e web**), com atuação também em 
 
 ## 🚀 Projetos em Destaque
 
-> **Atenção:** Substitua os marcadores abaixo pelos seus projetos e links quando estiver pronto.
+### [MercadoPDV](https://github.com/AlexMatos-dev/MercadoPDV)
+Aplicativo desktop offline de ponto de venda (PDV) para pequeno mercado, com cadastro e edição de produtos, venda por unidade ou peso, carrinho, múltiplas formas de pagamento, baixa automática de estoque e histórico de vendas usando banco local SQLite.
+- **Tecnologias:** Java, JavaFX, SQLite, Maven
 
-### 1. `[PREENCHER: Nome do Projeto 1]`
-- **Descrição:** `[PREENCHER: Breve resumo do projeto e do problema que ele resolve]`
-- **Tecnologias:** `[PREENCHER: Ex.: C#/.NET, SQLite]`
-- **Link:** `[PREENCHER: URL do repositório ou demonstração]`
+### [reserva_uab_flutter](https://github.com/AlexMatos-dev/reserva_uab_flutter)
+Aplicativo **Reserva UAB** desenvolvido em Flutter com persistência local em SQLite.
+- **Tecnologias:** Dart, Flutter, SQLite
 
-### 2. `[PREENCHER: Nome do Projeto 2]`
-- **Descrição:** `[PREENCHER: Breve resumo do projeto e do problema que ele resolve]`
-- **Tecnologias:** `[PREENCHER: Ex.: Dart/Flutter, SQLite]`
-- **Link:** `[PREENCHER: URL do repositório ou demonstração]`
-
-### 3. `[PREENCHER: Nome do Projeto 3]`
-- **Descrição:** `[PREENCHER: Breve resumo do projeto e do problema que ele resolve]`
-- **Tecnologias:** `[PREENCHER: Ex.: Python ou Java/JavaFX]`
-- **Link:** `[PREENCHER: URL do repositório ou demonstração]`
+### [emboxcaixas](https://github.com/AlexMatos-dev/emboxcaixas)
+Site institucional responsivo desenvolvido para a **EmBox**, fabricante de caixas e embalagens para pizzarias.
+- **Tecnologias:** TypeScript, React, Vite, Tailwind CSS
 
 ---
 
-## 📫 Contato e Portfólio
+## 📫 Contato
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AlexMatos-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white)](https://www.linkedin.com/in/alexmatos-dev/)
-
-- **Portfólio:** `[PREENCHER: URL do portfólio]`
-- **E-mail:** `[PREENCHER (opcional): seu e-mail de contato]`
 
 ---
 
